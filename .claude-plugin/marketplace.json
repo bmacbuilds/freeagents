@@ -1,0 +1,132 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "freeagents",
+  "description": "Free Agents: every free AI skill by Brian MacDonald in one catalog. Add it once and each skill updates itself.",
+  "owner": {
+    "name": "Brian MacDonald",
+    "url": "https://github.com/bmacbuilds"
+  },
+  "plugins": [
+    {
+      "name": "reeleditor",
+      "description": "Turns a talking-head phone video into a finished vertical reel, with captions, a hook, cards and camera moves on the words you say, and plans a reel before you film.",
+      "source": {
+        "source": "github",
+        "repo": "bmacbuilds/reel-editor-skill"
+      },
+      "category": "productivity",
+      "homepage": "https://github.com/bmacbuilds/reel-editor-skill"
+    },
+    {
+      "name": "traderos",
+      "description": "TraderOS for Claude Code: the /traderos:trader skill runs the traderos CLI on this computer for trading research and hypothetical planning, with paper tickets and paper orders only, never live. Not investment advice.",
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/bmacbuilds/trader-skill.git",
+        "path": "claude-plugin"
+      },
+      "category": "productivity",
+      "homepage": "https://github.com/bmacbuilds/trader-skill"
+    },
+    {
+      "name": "appcloning",
+      "description": "Turn an app idea, URL, or screenshots into a working application. /appcloning plans, builds and tests it; each of its eleven stages is also its own command.",
+      "source": {
+        "source": "github",
+        "repo": "bmacbuilds/app-cloning-skill"
+      },
+      "category": "productivity",
+      "homepage": "https://github.com/bmacbuilds/app-cloning-skill"
+    },
+    {
+      "name": "instagram",
+      "description": "Fourteen commands that run your Instagram account with you: today's round on one page, reels with a scored hook and a timed beat sheet, what is working in your niche, captions, carousels, stories, your profile, your week, comments, replies and DMs. It writes; you post.",
+      "source": {
+        "source": "github",
+        "repo": "bmacbuilds/instagram-skill"
+      },
+      "category": "productivity",
+      "homepage": "https://github.com/bmacbuilds/instagram-skill"
+    },
+    {
+      "name": "linkedin",
+      "description": "Eleven commands that run your LinkedIn with you: posts off 21 hook formulas in your own voice, comments, replies, your profile scored out of 100, the week's plan, carousels, DMs, your inbox sorted, and a cleanup for any draft. It writes; you post.",
+      "source": {
+        "source": "github",
+        "repo": "bmacbuilds/linkedin-skill"
+      },
+      "category": "productivity",
+      "homepage": "https://github.com/bmacbuilds/linkedin-skill"
+    },
+    {
+      "name": "youtube",
+      "description": "Eleven commands that run your YouTube channel with you: scripts with a scored hook, the title and thumbnail as one pair, an edit list from your transcript, where viewers leave, Shorts, descriptions, chapters, your week and your comments. It writes; you upload.",
+      "source": {
+        "source": "github",
+        "repo": "bmacbuilds/youtube-skill"
+      },
+      "category": "productivity",
+      "homepage": "https://github.com/bmacbuilds/youtube-skill"
+    },
+    {
+      "name": "builder",
+      "description": "Builds AI agents for a real business, as Claude skills: a business brain, approval gates, an agent card and a schedule, tested on the business's own example and ready to hand over.",
+      "source": {
+        "source": "github",
+        "repo": "bmacbuilds/builder-skill"
+      },
+      "category": "productivity",
+      "homepage": "https://github.com/bmacbuilds/builder-skill"
+    },
+    {
+      "name": "closer",
+      "description": "Eleven commands that run a small sales team: leads found from public listings with the gap you fix, cold email drafted for your yes, follow-ups until a call is booked, the call on your calendar, a brief on the prospect, a coach during the call, the proposal and the contract, every email and call logged on one board, quiet deals won back and the month forecast.",
+      "source": {
+        "source": "github",
+        "repo": "bmacbuilds/closer-skill"
+      },
+      "category": "productivity",
+      "homepage": "https://github.com/bmacbuilds/closer-skill"
+    },
+    {
+      "name": "founder",
+      "description": "Eleven commands that test a business before you launch it: a board that applies three published frameworks, a competitor scout, a panel of simulated buyers, pricing, the offer, a CFO for the real margins, marketing, brand, operations, the launch, and the business plan with a verdict.",
+      "source": {
+        "source": "github",
+        "repo": "bmacbuilds/founder-skill"
+      },
+      "category": "productivity",
+      "homepage": "https://github.com/bmacbuilds/founder-skill"
+    },
+    {
+      "name": "funder",
+      "description": "Twelve commands that take a startup from idea to a funded round: today's investor round on one page, competitors' weak points from their own App Store reviews, the market size, a 36-month model, the business plan and the pitch deck, investors ranked by fit from public sources and SEC filings, outreach drafted for your yes, the pitch coach, term sheets in plain English, the data room and investor updates.",
+      "source": {
+        "source": "github",
+        "repo": "bmacbuilds/funder-skill"
+      },
+      "category": "productivity",
+      "homepage": "https://github.com/bmacbuilds/funder-skill"
+    },
+    {
+      "name": "launcher",
+      "description": "Your Product Hunt launch team: the plan, the page and the people, each on your yes.",
+      "source": {
+        "source": "github",
+        "repo": "bmacbuilds/launcher-skill"
+      },
+      "category": "productivity",
+      "homepage": "https://github.com/bmacbuilds/launcher-skill"
+    },
+    {
+      "name": "owner",
+      "description": "Forty-four commands that help run a small business, from one link or /owner: cash and payroll, bills, invoices, the month-end close and tax-season papers, leads and outreach, the CRM, ads, content and reviews, proposals, contracts and grants, the inbox, hiring and stock, and a Monday brief. It works with the tools the owner already has connected in their AI app, or a file, a PDF or a pasted email, and nothing is sent, posted, paid or written to their systems without their yes.",
+      "source": {
+        "source": "github",
+        "repo": "bmacbuilds/owner-skill"
+      },
+      "category": "productivity",
+      "homepage": "https://github.com/bmacbuilds/owner-skill"
+    }
+  ]
+}
