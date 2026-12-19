@@ -19,7 +19,7 @@ It works for a person or a company.
 
 ## Add it
 
-**Claude (web, desktop and phone):** in Customize, Plugins, choose Add marketplace and enter `bmacbuilds/freeagents`, turn on Sync automatically, then add **AI Bio**. Or upload [ai-bio.zip](https://github.com/bmacbuilds/freeagents/releases/latest/download/ai-bio.zip) in Customize, Skills.
+**Claude (web, desktop and phone):** in Customize, Plugins, choose Add marketplace and enter `bmacbuilds/freeagents`, turn on Sync automatically, then add **AI Bio**.
 
 **Claude Code:**
 
