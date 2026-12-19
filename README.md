@@ -21,7 +21,7 @@ Cowork and Claude Code.
 
 ```
 /plugin marketplace add bmacbuilds/freeagents
-/plugin install reeleditor@freeagents
+/plugin install aibio@freeagents
 ```
 
 Then run `/plugin`, open **Marketplaces**, choose `freeagents` and turn on auto-update, which starts off for a catalog you
@@ -31,6 +31,7 @@ add yourself.
 
 | Skill | Add it as | What it does |
 |---|---|---|
+| [AI Bio](https://github.com/bmacbuilds/freeagents/tree/main/aibio) | `aibio@freeagents` | Your AI already knows you. Let it build your AI Bio: a suggested bio in the first reply, then the pages behind it, kept current. |
 | [Reel Editor](https://github.com/bmacbuilds/reel-editor-skill) | `reeleditor@freeagents` | Turn a video of yourself talking into a finished vertical reel: pauses and retakes cut, captions in your own words. For Claude and ChatGPT. |
 | [Trader](https://github.com/bmacbuilds/trader-skill) | `traderos@freeagents` | Test trading ideas with Claude: research a stock, test a strategy on real prices, read the filings. Research and paper trading only. |
 | [App Cloning](https://github.com/bmacbuilds/app-cloning-skill) | `appcloning@freeagents` | Turn an idea, an app you like or a few screenshots into a working app, right in Claude or ChatGPT. |

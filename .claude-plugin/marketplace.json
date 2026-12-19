@@ -8,6 +8,13 @@
   },
   "plugins": [
     {
+      "name": "aibio",
+      "description": "Your AI already knows you. Let it build your AI Bio: a suggested bio in the first reply, no questionnaire, then the pages of your AI Bio's knowledge base, kept current and sent back to AI Bio for your approval.",
+      "source": "./aibio",
+      "category": "productivity",
+      "homepage": "https://github.com/bmacbuilds/freeagents/tree/main/aibio"
+    },
+    {
       "name": "reeleditor",
       "description": "Turns a talking-head phone video into a finished vertical reel, with captions, a hook, cards and camera moves on the words you say, and plans a reel before you film.",
       "source": {
